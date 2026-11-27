@@ -265,7 +265,7 @@ local function screenshot(type)
 	return hl.dsp.exec_cmd("hyprshot --clipboard-only -z -m "..type)
 end
 hl.bind("PRINT", screenshot("region"))
-hl.bind(main_mod.." + PRINT", screenshot("window"))
+hl.bind(main_mod.." + PRINT", screenshot("window -m active"))
 hl.bind(main_mod.." + SHIFT + PRINT", screenshot("output"))
 
 local function color()
