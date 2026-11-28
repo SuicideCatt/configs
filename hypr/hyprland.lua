@@ -236,6 +236,16 @@ hl.bind(main_mod.." + mouse:272", hl.dsp.window.drag(), { mouse = true })
 hl.bind(main_mod.." + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
 hl.bind(
+	main_mod.." + F4",
+	function ()
+		hl.timer(function ()
+			hl.dispatch(hl.dsp.dpms({ action = "toggle" }))
+		end, {timeout = 500, type = "oneshot"})
+	end,
+	{ release = true }
+)
+
+hl.bind(
 	"XF86AudioMute",
 	hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_SINK@ toggle"),
 	{ locked = true }
