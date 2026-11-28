@@ -6,10 +6,10 @@ sudo pacman -Sy zsh-completions \
 	zsh-autosuggestions zsh-syntax-highlighting pkgfile \
 	git zsh neovim python-gobject python-pynvim \
 	qt5ct qt6ct glib2 \
-	hyprland waybar hyprlock hyprpaper hypridle hyprlauncher \
+	hyprland waybar hyprlock hyprpaper hypridle hyprlauncher hyprshot hyprpicker \
 	xdg-desktop-portal-hyprland wl-clipboard kitty pcmanfm-qt swaync \
-	lua-language-server clang
-yay -S hyprshot hyprpicker glsl_analyzer mpvpaper
+	lua-language-server clang lldb
+yay -S glsl_analyzer mpvpaper
 sudo pkgfile -u
 git clone https://github.com/SuicideCatt/configs ~/.config/sct_config
 cd ~/.config/sct_config
