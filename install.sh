@@ -90,4 +90,13 @@ link_dir cava "$UCONFIG/cava"
 llinking "superfile config"
 link_dir superfile "$UCONFIG/superfile"
 
-fc-cache -f -v
+lupdating "fc-cache"
+fc-cache -f
+FC_CACHE=$?
+if [ $FC_CACHE == 0 ]; then ldone; fi;
+
+if [ -n "$HYPRLAND_INSTANCE_SIGNATURE" ]
+then
+	lupdating "hyprctl reload"
+	hyprctl reload
+fi
